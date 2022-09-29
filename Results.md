@@ -17,11 +17,10 @@ Model is trained on children autism [dataset][dataddr]. Training results are giv
 | Testing Loss | 0.4454 |
 | Testing Classification Accuracy | 0.85 |
 | Testing Clustering Accuracy | 0.805 |
-
-***Precision:*** 0.816  
-***Recall:*** 0.816  
-***F1 Score:*** 0.816  
-***Jaccard Score:*** 0.6914  
+| Precision | 0.816 |
+| Recall | 0.816 |
+| F1 Score | 0.816 |
+| Jaccard Score | 0.6914 |
 
 Epoch loss was as following:
 
