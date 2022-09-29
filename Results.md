@@ -1,7 +1,7 @@
 Model is trained on children autism [dataset][dataddr]. Training results are given below:
 
 | Parameters | Values |
-|:----:|:------:|
+|:----|:------:|
 | Training Epochs | 30 |
 | Learning Rate | 0.00001 |
 | Batch Size | 32 |
