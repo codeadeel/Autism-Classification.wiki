@@ -54,6 +54,14 @@ Confusion Matrix after validation was computed as below:
 
 ![Confusion Matrix][va confusion]
 
+Classification histogram after validation was computed as below:
+
+![Classification Histogram][chist]
+
+Embedding histogram after validation was computed as below:
+
+![Embedding Histogram][ehist]
+
 [loss]: https://github.com/codeadeel/Autism-Classification/blob/main/MarkDown-Data/epoch_loss.png
 [caccu]: https://github.com/codeadeel/Autism-Classification/blob/main/MarkDown-Data/epoch_classification_accuracy.png
 [eaccu]: https://github.com/codeadeel/Autism-Classification/blob/main/MarkDown-Data/epoch_embedding_accuracy.png
@@ -62,4 +70,6 @@ Confusion Matrix after validation was computed as below:
 [f1]: https://github.com/codeadeel/Autism-Classification/blob/main/MarkDown-Data/epoch_f1score.png
 [jaccard]: https://github.com/codeadeel/Autism-Classification/blob/main/MarkDown-Data/epoch_jaccard.png
 [va confusion]: https://github.com/codeadeel/Autism-Classification/blob/main/MarkDown-Data/validation_21_confusion_matrix.png
+[chist]: https://github.com/codeadeel/Autism-Classification/blob/main/MarkDown-Data/validation_21_classification_histogram.png
+[ehist]: https://github.com/codeadeel/Autism-Classification/blob/main/MarkDown-Data/validation_21_embedding_histogram.png
 [dataddr]: https://drive.google.com/drive/folders/1XQU0pluL0m3TIlXqntano12d68peMb8A?usp=sharing
