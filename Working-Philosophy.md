@@ -5,3 +5,22 @@ The subject problem here is to classify between Autism and Non-Autism classes us
 
 * Classification using classification layer
 * Classification using embedding cluster
+
+## Inference
+As discussed above, inference architecture has two modes, Classifcation by classification layer of neural network is called ***classification using classification layer***. It has fixed number of parameters and neurons. Hence, inference labels are same as of training data.
+
+On the other hand, classification using embedding cluster by similarity computation is called ***classification using embedding cluster***. In this method, based data is provided to inference architecture to generate embedding cluster. A target image can be classified by computing maximum number of similar samples, where cosine similarity should be greater than pre-defined similarity threshold. Inference by embedding cluster mode, requires base data to generate embedding cluster, and should have following directory hierarchy:
+
+```
+data
+  |- Class 1
+  |    |- Sample 1
+  |    |- Sample 2
+  |    |- ...
+  |
+  |- Class 2
+  |    |- Sample 1
+  |    |- Sample 2
+  |    |- ...
+  |- ...
+```
