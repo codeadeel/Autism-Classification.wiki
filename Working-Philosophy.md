@@ -6,6 +6,53 @@ The subject problem here is to classify between Autism and Non-Autism classes us
 * Classification using classification layer
 * Classification using embedding cluster
 
+To train the architecture, subject data should be divided into following three categories:
+
+* training
+* validation
+* testing
+
+Furthermore, the subject training data should consists of following directory hierarchy:
+
+```
+data
+  |- training
+  |       |- Class 1
+  |       |    |- Sample 1
+  |       |    |- Sample 2
+  |       |    |- ...
+  |       |
+  |       |- Class 2
+  |       |    |- Sample 1
+  |       |    |- Sample 2
+  |       |    |- ...
+  |       |- ...
+  |
+  |- validation
+  |        |- Class 1
+  |        |    |- Sample 1
+  |        |    |- Sample 2
+  |        |    |- ...
+  |        |
+  |        |- Class 2
+  |        |    |- Sample 1
+  |        |    |- Sample 2
+  |        |    |- ...
+  |        |- ...
+  |
+  testing
+       |- Class 1
+       |    |- Sample 1
+       |    |- Sample 2
+       |    |- ...
+       |
+       |- Class 2
+       |    |- Sample 1
+       |    |- Sample 2
+       |    |- ...
+       |- ...
+```
+
 ## Inference
 As discussed above, inference architecture has two modes, Classifcation by classification layer of neural network is called ***classification using classification layer***. It has fixed number of parameters and neurons. Hence, inference labels are same as of training data.
 
