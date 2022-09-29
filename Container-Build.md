@@ -17,3 +17,19 @@ docker run --rm -it --gpus all \
     -p [ Your Port to Expose Server ]:8080 \
     autism_classification:server [ Your Arguments ]
 ```
+
+## Trainer
+Training on the subject data can be automatically done and handled by training pipeline. To build the container, following command can be used:
+
+```bash
+docker build -t autism_classification:trainer -f Build_Trainer .
+```
+
+Also, to execute container, following command can be used:
+
+```bash
+docker run --rm -it --gpus all \
+    -v [ Required: Your Path to Data Directory ]:/data \
+    -v [ Required / Optional: Your Directory Path to Save Output Files ]:/resources \
+    autism_classification:trainer [ Your Arguments ]
+```
