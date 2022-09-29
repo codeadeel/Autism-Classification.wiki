@@ -22,42 +22,52 @@ Model is trained on children autism [dataset][dataddr]. Training results are giv
 | F1 Score | 0.816 |
 | Jaccard Score | 0.6914 |
 
+### Epoch Loss
 Epoch loss was as following:
 
 ![Epoch Loss][loss]
 
+### Epoch Classification Accuracy
 Epoch classification accuracy was as following:
 
 ![Epoch Classification Accuracy][caccu]
 
+### Epoch Embedding Accuracy
 Epoch embedding accuracy was as following:
 
 ![Epoch Embedding Accuracy][eaccu]
 
+### Epoch Precision
 Epoch precision was as following:
 
 ![Epoch Precision][precision]
 
+### Epoch Recall
 Epoch recall was as following:
 
 ![Epoch Recall][recall]
 
+### Epoch F1-Score
 Epoch F1-score was as following:
 
 ![Epoch F1-Score][f1]
 
+### Epoch Jaccard Score
 Epoch Jaccard was as following:
 
 ![Epoch Jaccard Score][jaccard]
 
+### Confusion Matrix
 Confusion Matrix after validation was computed as below:
 
 ![Confusion Matrix][va confusion]
 
+### Classification Histogram
 Classification histogram after validation was computed as below:
 
 ![Classification Histogram][chist]
 
+### Embedding Histogram
 Embedding histogram after validation was computed as below:
 
 ![Embedding Histogram][ehist]
