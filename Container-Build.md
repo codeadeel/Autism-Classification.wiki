@@ -33,3 +33,36 @@ docker run --rm -it --gpus all \
     -v [ Required / Optional: Your Directory Path to Save Output Files ]:/resources \
     autism_classification:trainer [ Your Arguments ]
 ```
+
+## Inference
+For inference on subject images, you can simply used the [inference client][infclient], from terminal or command line, with the following arguments:
+
+```bash
+usage: inference_client.py [-h] -l LINKS [LINKS ...] -ip SERVER_IP
+
+Autism Classification Inference Client.
+
+optional arguments:
+  -h,  --help                   show this help message and exit
+  -l,  --links [LINKS ...]      Absolute Address of Subject Images
+  -ip, --server_ip              IP Address to REST Server => IP:Port
+```
+
+Also in terms of API usage:
+
+```python
+from inference_client import *
+
+autism_classification_inference_server_ip = 'http://172.17.0.2:8080'
+
+img1 = 'some image path'
+img2 = 'some image path'
+
+img_batch = [img1, img2, ...]
+
+target_server = Classify(autism_classification_inference_server_ip)
+
+results, status_code = target_server(img_batch)
+```
+
+[infclient]: https://github.com/codeadeel/Autism-Classification/blob/main/Server/inference_client.py
