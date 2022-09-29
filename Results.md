@@ -1,21 +1,22 @@
 Model is trained on children autism [dataset][dataddr]. Training results are given below:
 
-***Training Epochs:*** 30  
-***Learning Rate:*** 0.00001  
-***Batch Size:*** 32  
-***Similarity Threshold:*** 0.75  
-***Training Samples:*** 2526  
-***Validation Samples:*** 200  
-***Testing Samples:***  200
-
-***Average Training Loss:*** 0.274  
-***Average Training Accuracy:*** 0.876  
-***Average Validation Loss:*** 0.508  
-***Average Validation Classification Accuracy:*** 0.816  
-***Average Validation Clustering Accuracy:*** 0.766  
-***Testing Loss:*** 0.4454  
-***Testing Classification Accuracy:*** 0.85  
-***Testing Clustering Accuracy:*** 0.805  
+| Parameters | Values |
+|:----:|:------:|
+| Training Epochs | 30 |
+| Learning Rate | 0.00001 |
+| Batch Size | 32 |
+| Similarity Threshold | 0.75 |  
+| Training Samples | 2526 |
+| Validation Samples | 200 |
+| Testing Samples | 200 |
+| Average Training Loss | 0.274 |
+| Average Training Accuracy | 0.876 |
+| Average Validation Loss | 0.508 |
+| Average Validation Classification Accuracy | 0.816 |
+| Average Validation Clustering Accuracy | 0.766 |
+| Testing Loss | 0.4454 |
+| Testing Classification Accuracy | 0.85 |
+| Testing Clustering Accuracy | 0.805 |
 
 ***Precision:*** 0.816  
 ***Recall:*** 0.816  
