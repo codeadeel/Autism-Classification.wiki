@@ -1,3 +1,5 @@
+![Autism Classification Working Philosophy][working philosophy]
+
 Different components of architecture, have different working philosophy. Some of them are given following:
 
 ## Trainer
@@ -73,3 +75,5 @@ data
 ```
 
 The modes of inference are subject to base data availability. If we provide base data to inference architecutre, it will automatically create embedding cluster, else it will use last neural layer of the network for classification.
+
+[working philosophy]: https://github.com/codeadeel/Autism-Classification/blob/main/MarkDown-Data/working_philosophy.jpg
