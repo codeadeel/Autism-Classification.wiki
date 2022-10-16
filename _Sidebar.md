@@ -1,1 +1,0 @@
-#### Deep Learning Autism Classification, using client-server architecture for low resource consumption & easy deployment.
