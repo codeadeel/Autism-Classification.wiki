@@ -42,17 +42,17 @@ data
   |        |    |- ...
   |        |- ...
   |
-  testing
-       |- Class 1
-       |    |- Sample 1
-       |    |- Sample 2
-       |    |- ...
-       |
-       |- Class 2
-       |    |- Sample 1
-       |    |- Sample 2
-       |    |- ...
-       |- ...
+  |- testing
+           |- Class 1
+           |    |- Sample 1
+           |    |- Sample 2
+           |    |- ...
+           |
+           |- Class 2
+           |    |- Sample 1
+           |    |- Sample 2
+           |    |- ...
+           |- ...
 ```
 
 ## Inference
