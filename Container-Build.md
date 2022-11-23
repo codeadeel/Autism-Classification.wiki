@@ -18,6 +18,16 @@ docker run --rm -it --gpus all \
     autism_classification:server [ Your Arguments ]
 ```
 
+For the more automated approach, following command can be used:
+
+```bash
+docker run --rm -it --gpus all \
+    -v [ Required: Your Directory Path to Save Output Files ]:/resources \
+    -v [ Optional: Your Path to Base Data Directory ]:/data \
+    -p [ Your Port to Expose Server ]:8080 \
+    codeadeel/autism_classification:server [ Your Arguments ]
+```
+
 ## Trainer
 Training on the subject data can be automatically done and handled by training pipeline. To build the container, following command can be used:
 
@@ -32,6 +42,15 @@ docker run --rm -it --gpus all \
     -v [ Required: Your Path to Data Directory ]:/data \
     -v [ Required / Optional: Your Directory Path to Save Output Files ]:/resources \
     autism_classification:trainer [ Your Arguments ]
+```
+
+For the more automated approach, following command can be used:
+
+```bash
+docker run --rm -it --gpus all \
+    -v [ Required: Your Path to Data Directory ]:/data \
+    -v [ Required / Optional: Your Directory Path to Save Output Files ]:/resources \
+    codeadeel/autism_classification:trainer [ Your Arguments ]
 ```
 
 ## Inference
