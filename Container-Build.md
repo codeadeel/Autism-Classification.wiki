@@ -12,7 +12,7 @@ Also, to execute container, following command can be used:
 
 ```bash
 docker run --rm -it --gpus all \
-    -v [ Required: Your Directory Path to Save Output Files ]:/resources \
+    -v [ Required: Your Directory Path to Saved Output Files ]:/resources \
     -v [ Optional: Your Path to Base Data Directory ]:/data \
     -p [ Your Port to Expose Server ]:8080 \
     autism_classification:server [ Your Arguments ]
@@ -22,7 +22,7 @@ For the more automated approach, following command can be used:
 
 ```bash
 docker run --rm -it --gpus all \
-    -v [ Required: Your Directory Path to Save Output Files ]:/resources \
+    -v [ Required: Your Directory Path to Saved Output Files ]:/resources \
     -v [ Optional: Your Path to Base Data Directory ]:/data \
     -p [ Your Port to Expose Server ]:8080 \
     codeadeel/autism_classification:server [ Your Arguments ]
